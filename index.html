@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Новорічний розіграш MARSTEK VENUS-E</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#071b16;color:#fff;
+ font-family:Arial,sans-serif;
+}
+.container{width:min(1050px,92%);margin:auto}
+header{
+ padding:22px 0;display:flex;
+ justify-content:space-between;align-items:center;
+ color:#f2d58c;font-weight:bold;
+}
+.pill{border:1px solid #71836c;border-radius:30px;padding:9px 13px;font-size:12px}
+.hero{
+ display:grid;grid-template-columns:1fr 1fr;
+ gap:30px;align-items:center;padding:45px 0;
+}
+.eyebrow{color:#e9c879;font-size:12px;letter-spacing:3px}
+h1{font-size:clamp(38px,6vw,65px);line-height:1.05;margin:15px 0}
+h1 span{color:#e9c879}
+p{color:#c0d0c5;line-height:1.7}
+.photo{
+ min-height:330px;background:#e7e9e5;
+ border-radius:25px;padding:20px;
+ display:grid;place-items:center;position:relative;
+}
+.photo img{width:100%;max-width:420px;mix-blend-mode:multiply}
+.prize{
+ position:absolute;right:15px;top:15px;
+ background:#15382b;color:#f5dfaa;
+ border:1px solid #d8bc76;border-radius:50%;
+ width:75px;height:75px;display:grid;
+ place-items:center;text-align:center;font-size:11px;
+}
+.btn{
+ display:inline-block;padding:15px 22px;
+ border:0;border-radius:12px;
+ background:linear-gradient(135deg,#f5dfa4,#d3a94e);
+ color:#14251b;font-weight:bold;
+ text-decoration:none;cursor:pointer;font-size:15px;
+}
+.btn.secondary{background:transparent;color:white;border:1px solid #657c6c}
+section{padding:35px 0}
+h2{text-align:center;font-size:32px}
+.subtitle{text-align:center;max-width:650px;margin:0 auto 25px}
+.timer{
+ display:grid;grid-template-columns:repeat(4,1fr);
+ gap:10px;max-width:650px;margin:25px auto;
+}
+.time{
+ background:#123126;border:1px solid #48634e;
+ border-radius:15px;padding:18px 5px;text-align:center;
+}
+.time strong{display:block;font-size:35px;color:#f5dfaa}
+.time small{color:#b9c9bd}
+.features{
+ display:grid;grid-template-columns:repeat(3,1fr);gap:12px;
+}
+.feature,.panel{
+ background:#102a21;border:1px solid #355344;
+ border-radius:17px;padding:20px;
+}
+.feature b{display:block;color:#f1d58e;font-size:19px;margin-bottom:8px}
+.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+label{display:block;color:#c0d0c5;font-size:13px;margin:15px 0 7px}
+input{
+ width:100%;padding:14px;border-radius:10px;
+ border:1px solid #506b5a;background:#071b16;
+ color:white;font-size:16px;
+}
+.quantity{display:flex;gap:10px;align-items:center}
+.quantity button{
+ width:44px;height:44px;border-radius:10px;
+ border:1px solid #617d69;background:#19392c;
+ color:#f5dfaa;font-size:22px;cursor:pointer;
+}
+.quantity input{max-width:90px;text-align:center}
+.total{
+ display:flex;justify-content:space-between;
+ border-top:1px solid #355344;padding-top:18px;
+ margin-top:20px;color:#c0d0c5;
+}
+.total strong{font-size:26px;color:#f5dfaa}
+.cardbox{
+ background:#071b16;border:1px dashed #a18b50;
+ padding:20px;border-radius:15px;margin:15px 0;
+}
+.cardnumber{font-size:22px;letter-spacing:2px;color:#f5dfaa;font-weight:bold;margin:13px 0}
+.note{font-size:12px;color:#aebfb3;line-height:1.6}
+.status{
+ background:#1b382c;border-radius:10px;
+ padding:13px;margin-top:13px;color:#d4e0d6;
+ font-size:13px;line-height:1.5;
+}
+footer{text-align:center;color:#91a497;padding:35px 0;font-size:12px}
+@media(max-width:700px){
+ .hero,.formgrid{grid-template-columns:1fr}
+ .hero{padding-top:20px}
+ .features{grid-template-columns:1fr}
+ .timer{gap:6px}
+ .time{padding:13px 3px}
+ .time strong{font-size:27px}
+ header{font-size:11px}
+ .cardnumber{font-size:19px}
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<header>
+ <div>✦ MARSTEK · НОВОРІЧНИЙ РОЗІГРАШ</div>
+ <div class="pill">31.12.2026 · 10:00</div>
+</header>
+
+<main>
+<div class="hero">
+ <div>
+  <div class="eyebrow">✨ СВЯТКОВИЙ РОЗІГРАШ</div>
+  <h1>Зустрінь Новий рік <span>з MARSTEK</span></h1>
+  <p>Отримай шанс виграти MARSTEK VENUS-E — систему накопичення енергії для дому. Обирай квитки та долучайся до новорічного розіграшу!</p>
+  <a class="btn" href="#join">🎟 Взяти участь</a>
+ </div>
+
+ <div class="photo">
+  <div class="prize">ГОЛОВНИЙ<br>ПРИЗ 🎁</div>
+  <img src="marstek-venus-e.jpg"
+       alt="MARSTEK VENUS-E"
+       onerror="this.style.display='none';document.getElementById('photoFallback').style.display='block'">
+  <div id="photoFallback" style="display:none;color:#14251b;text-align:center;font-weight:bold">
+   MARSTEK VENUS-E<br>
+   <small>Фото додамо окремим файлом</small>
+  </div>
+ </div>
+</div>
+
+<section>
+ <h2>До розіграшу залишилося</h2>
+ <p class="subtitle">Переможця буде визначено 31 грудня 2026 року о 10:00 за київським часом.</p>
+
+ <div class="timer">
+  <div class="time"><strong id="days">00</strong><small>Днів</small></div>
+  <div class="time"><strong id="hours">00</strong><small>Годин</small></div>
+  <div class="time"><strong id="minutes">00</strong><small>Хвилин</small></div>
+  <div class="time"><strong id="seconds">00</strong><small>Секунд</small></div>
+ </div>
+
+ <div class="features">
+  <div class="feature"><b>🎁 Головний приз</b><p>Система накопичення енергії MARSTEK VENUS-E.</p></div>
+  <div class="feature"><b>🎟 100 грн</b><p>Вартість одного квитка. Можна придбати декілька.</p></div>
+  <div class="feature"><b>🕙 31 грудня</b><p>Розіграш о 10:00. Не пропусти визначення переможця!</p></div>
+ </div>
+</section>
+
+<section id="join">
+ <h2>Візьми участь у розіграші</h2>
+ <p class="subtitle">Заповни форму та отримай реквізити для оплати.</p>
+
+ <div class="formgrid">
+  <div class="panel">
+   <h3>Твоя заявка</h3>
+
+   <label for="name">Ім'я</label>
+   <input id="name" placeholder="Твоє ім'я">
+
+   <label for="contact">Телефон або Telegram</label>
+   <input id="contact" placeholder="+380... або @username">
+
+   <label>Кількість квитків</label>
+   <div class="quantity">
+    <button id="minus" type="button">−</button>
+    <input id="quantity" type="number" min="1" max="50" value="1">
+    <button id="plus" type="button">+</button>
+   </div>
+
+   <div class="total">
+    <span>До сплати:</span>
+    <strong id="sum">100 грн</strong>
+   </div>
+
+   <button class="btn" id="prepare" style="width:100%;margin-top:18px">
+    Підготувати оплату →
+   </button>
+
+   <div class="status" id="formStatus">
+    Заповни дані та підготуй свою заявку.
+   </div>
+  </div>
+
+  <div class="panel">
+   <h3>Оплата переказом</h3>
+   <p>Переказ здійснюється вручну на картку організатора.</p>
+
+   <div class="cardbox">
+    <div class="note">КАРТКА ДЛЯ ОПЛАТИ</div>
+    <div class="cardnumber">4441 1111 8172 6617</div>
+    <button class="btn secondary" id="copy" style="width:100%">
+     Скопіювати номер картки
+    </button>
+    <p class="note">Ім'я отримувача не вказується. Нікому не передавай CVV та PIN-код.</p>
+   </div>
+
+   <button class="btn" id="paid" style="width:100%">
+    Я оплатив — надіслати заявку
+   </button>
+
+   <div class="status" id="paymentStatus">
+    Статус: заявка ще не створена.
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ Новорічний розіграш MARSTEK VENUS-E · 2026<br>
+ Перед запуском необхідно опублікувати повні правила розіграшу та інформацію про організатора.
+</footer>
+</div>
+
+<script>
+const target = new Date("2026-12-31T10:00:00+02:00").getTime();
+
+function updateTimer(){
+ let diff = target - Date.now();
+ if(diff <= 0){
+  ["days","hours","minutes","seconds"].forEach(id=>{
+   document.getElementById(id).textContent="00";
+  });
+  return;
+ }
+ const days=Math.floor(diff/86400000);
+ diff%=86400000;
+ const hours=Math.floor(diff/3600000);
+ diff%=3600000;
+ const minutes=Math.floor(diff/60000);
+ const seconds=Math.floor((diff%60000)/1000);
+
+ document.getElementById("days").textContent=days;
+ document.getElementById("hours").textContent=String(hours).padStart(2,"0");
+ document.getElementById("minutes").textContent=String(minutes).padStart(2,"0");
+ document.getElementById("seconds").textContent=String(seconds).padStart(2,"0");
+}
+updateTimer();
+setInterval(updateTimer,1000);
+
+const quantity=document.getElementById("quantity");
+const sum=document.getElementById("sum");
+
+function updateSum(){
+ let n=Math.max(1,Math.min(50,parseInt(quantity.value)||1));
+ quantity.value=n;
+ sum.textContent=(n*100).toLocaleString("uk-UA")+" грн";
+}
+quantity.addEventListener("input",updateSum);
+
+document.getElementById("minus").onclick=()=>{
+ quantity.value=Math.max(1,(+quantity.value||1)-1);
+ updateSum();
+};
+document.getElementById("plus").onclick=()=>{
+ quantity.value=Math.min(50,(+quantity.value||1)+1);
+ updateSum();
+};
+
+let draft=null;
+
+document.getElementById("prepare").onclick=()=>{
+ const name=document.getElementById("name").value.trim();
+ const contact=document.getElementById("contact").value.trim();
+
+ if(!name||!contact){
+  document.getElementById("formStatus").textContent=
+   "Будь ласка, заповни ім’я та телефон або Telegram.";
+  return;
+ }
+
+ draft={
+  name:name,
+  contact:contact,
+  quantity:+quantity.value,
+  total:+quantity.value*100
+ };
+
+ document.getElementById("formStatus").textContent=
+  "Підготовлено: "+draft.quantity+" квит. на суму "+
+  draft.total+" грн. Зроби переказ, а потім натисни «Я оплатив».";
+};
+
+document.getElementById("copy").onclick=async()=>{
+ try{
+  await navigator.clipboard.writeText("4441111181726617");
+  document.getElementById("copy").textContent="Скопійовано ✓";
+ }catch(e){
+  document.getElementById("copy").textContent="Скопіюй номер: 4441 1111 8172 6617";
+ }
+};
+
+document.getElementById("paid").onclick=()=>{
+ const status=document.getElementById("paymentStatus");
+ if(!draft){
+  status.textContent="Спочатку заповни форму та натисни «Підготувати оплату».";
+  return;
+ }
+ status.textContent=
+  "Демо-режим: сайт ще не підключений до сервера та Telegram. " +
+  "Заявка фактично не надіслана. Це підключимо на наступному етапі.";
+};
+</script>
+</body>
+</html>
